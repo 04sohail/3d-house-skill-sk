@@ -1,7 +1,7 @@
 {
   "name": "house-walkthrough",
   "description": "Turn a house plan into a furnished 3D walkthrough website at real dimensions.",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "author": { "name": "04sohail" },
   "homepage": "https://github.com/04sohail/3d-house-skill-sk",
   "repository": "https://github.com/04sohail/3d-house-skill-sk",

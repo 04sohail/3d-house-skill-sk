@@ -33,7 +33,7 @@ Then ask, for example:
 - One or two floors, stairs, terrace, verandah, gate
 - English (western) and Indian toilets
 - Guided tour, room buttons, mini-map, full screen, phone controls
-- A plain static website that you can host anywhere
+- A plain static website (HTML) that you can host anywhere, with a `render.yaml` for Render
 
 ## Requirements
 

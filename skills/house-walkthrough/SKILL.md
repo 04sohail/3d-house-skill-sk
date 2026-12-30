@@ -84,7 +84,9 @@ mv site/assets/house.small.glb site/assets/house.glb
 
 ### 7. Share
 
-`site/` is a plain static website. It can go on any static host (for example Render: New, Static Site, publish directory `.`, no build command). Opening `index.html` directly from disk does not work; it needs a server.
+`site/` is a plain static website: `index.html`, scripts, the model and a `render.yaml`. Opening `index.html` directly from disk does not work; it needs a server. Any static host will do.
+
+For Render: put the contents of `site/` at the root of a git repository on GitHub and push it. Then in the Render dashboard choose **New > Static Site**, pick the repository, set **Publish directory** to `.` and leave **Build command** empty. The user signs in to Render and creates the site themselves.
 
 Publishing puts the plan of someone's home on the public internet. Ask before you push or deploy anything.
 
