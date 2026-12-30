@@ -11,12 +11,16 @@ The plan you approve first:
 
 ## Install
 
-In Claude Code:
+**In the Claude Code terminal**, run these one at a time:
 
 ```
 /plugin marketplace add 04sohail/3d-house-skill-sk
 /plugin install house-walkthrough@04sohail
 ```
+
+**In VS Code**, send `/plugin` on its own. In the window that opens, go to **Marketplaces**, add `04sohail/3d-house-skill-sk`, then install **house-walkthrough** from the **Plugins** tab.
+
+Start a new conversation after installing.
 
 Then ask, for example:
 
