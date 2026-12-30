@@ -35,6 +35,17 @@ Then ask, for example:
 - Guided tour, room buttons, mini-map, full screen, phone controls
 - A plain static website (HTML) that you can host anywhere, with a `render.yaml` for Render
 
+## Put your house online (Render)
+
+The skill builds a `site` folder: `index.html`, the 3D model and a `render.yaml`.
+
+1. Put the contents of `site` in its own GitHub repository (you can ask Claude to do this).
+2. In [Render](https://dashboard.render.com), choose **New > Static Site** and pick that repository.
+3. Set **Publish directory** to `.` and leave **Build command** empty.
+4. Click **Create**. Render gives you a link you can open on any phone.
+
+Anyone with that link can see your house plan.
+
 ## Requirements
 
 | Needed | For |
