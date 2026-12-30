@@ -1,0 +1,51 @@
+# House walkthrough: a floor plan into a 3D house you can walk through
+
+A [Claude Code](https://claude.com/claude-code) skill. Tell Claude your plot and rooms, or show it a sketch. It draws a 2D plan for your approval, then builds a furnished 3D house at real dimensions and gives you a website you can walk through on a laptop or phone.
+
+![Living room](docs/living.png)
+![Bedroom](docs/bedroom.png)
+
+The plan you approve first:
+
+![2D plan](docs/drawing.svg)
+
+## Install
+
+In Claude Code:
+
+```
+/plugin marketplace add 04sohail/3d-house-skill-sk
+/plugin install house-walkthrough@04sohail
+```
+
+Then ask, for example:
+
+> I have a 10 x 14 metre plot. I want 2 bedrooms, a kitchen, a living room, one English and one Indian toilet. Show me in 3D.
+
+## What you get
+
+- A 2D drawing with every room's clear size, before anything is built
+- Checks that each room can be walked into and the furniture fits
+- One or two floors, stairs, terrace, verandah, gate
+- English (western) and Indian toilets
+- Guided tour, room buttons, mini-map, full screen, phone controls
+- A plain static website that you can host anywhere
+
+## Requirements
+
+| Needed | For |
+|---|---|
+| Python 3.9+ | layout and drawing |
+| [Blender 4.5 LTS](https://www.blender.org/download/lts/4-5/) | the 3D build and lighting |
+| About 150 MB | free textures and models, downloaded once |
+| Node 18+ and Chrome (optional) | automatic testing and smaller downloads |
+
+Built and tested on Linux. macOS and Windows have not been tested yet.
+
+## Limits
+
+Rectangular rooms, up to two floors. It helps you see a design; it is not a construction drawing and does not check structure or building rules.
+
+## Licence
+
+MIT. See [NOTICE.md](NOTICE.md) for credits.

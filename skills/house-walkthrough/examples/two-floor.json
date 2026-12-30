@@ -1,0 +1,60 @@
+{
+  "title": "Sample two-floor house",
+  "plot": { "width": 9.0, "depth": 13.5 },
+  "floors": [
+    {
+      "rooms": [
+        { "id": "bed1", "name": "Bedroom 1", "type": "bedroom", "x": 0.6, "y": 0.6, "w": 3.6, "d": 3.8 },
+        { "id": "kitchen", "name": "Kitchen", "type": "kitchen", "x": 4.2, "y": 0.6, "w": 2.0, "d": 2.4 },
+        { "id": "bath1", "name": "Bathroom 1", "type": "bathroom", "x": 6.2, "y": 0.6, "w": 2.2, "d": 3.4 },
+        { "id": "hall", "name": "Hall", "type": "lobby", "x": 4.2, "y": 3.0, "w": 2.0, "d": 5.0 },
+        { "id": "stairs", "name": "Stairs", "type": "stairs", "entry": "front", "x": 6.2, "y": 4.0, "w": 2.2, "d": 4.0 },
+        { "id": "dining", "name": "Dining", "type": "dining", "x": 0.6, "y": 4.4, "w": 3.6, "d": 3.6 },
+        { "id": "living", "name": "Living", "type": "living", "x": 0.6, "y": 8.0, "w": 7.8, "d": 3.6 }
+      ],
+      "open": [["dining", "hall"], ["dining", "living"], ["hall", "living"], ["stairs", "living"], ["stairs", "hall"]],
+      "doors": [
+        { "between": ["living", "outside"], "side": "front", "width": 1.1, "at": 0.55 },
+        { "between": ["bed1", "hall"], "at": 0.9 },
+        { "between": ["bath1", "hall"] },
+        { "between": ["kitchen", "hall"] }
+      ],
+      "windows": [
+        { "room": "bed1", "side": "left" },
+        { "room": "bed1", "side": "back" },
+        { "room": "kitchen", "side": "back", "width": 1.0 },
+        { "room": "bath1", "side": "right", "width": 0.6, "sill": 1.6 },
+        { "room": "dining", "side": "left" },
+        { "room": "living", "side": "left" },
+        { "room": "living", "side": "front", "width": 1.8, "at": 0.1 }
+      ]
+    },
+    {
+      "rooms": [
+        { "id": "bed2", "name": "Bedroom 2", "type": "bedroom", "x": 0.6, "y": 0.6, "w": 3.6, "d": 4.2 },
+        { "id": "bath2", "name": "Bathroom 2", "type": "bathroom", "toilet": "indian", "x": 4.2, "y": 0.6, "w": 2.0, "d": 2.4 },
+        { "id": "bath3", "name": "Bathroom 3", "type": "bathroom", "x": 6.2, "y": 0.6, "w": 2.2, "d": 3.4 },
+        { "id": "lobby", "name": "Lobby", "type": "lobby", "x": 4.2, "y": 3.0, "w": 2.0, "d": 5.0 },
+        { "id": "stairs", "name": "Stairs", "type": "stairs", "entry": "front", "x": 6.2, "y": 4.0, "w": 2.2, "d": 4.0 },
+        { "id": "bed3", "name": "Bedroom 3", "type": "bedroom", "x": 0.6, "y": 4.8, "w": 3.6, "d": 3.2 },
+        { "id": "terrace", "name": "Terrace", "type": "terrace", "x": 0.6, "y": 8.0, "w": 7.8, "d": 3.6 }
+      ],
+      "open": [["stairs", "lobby"]],
+      "doors": [
+        { "between": ["bed2", "lobby"], "at": 0.9 },
+        { "between": ["bed3", "lobby"] },
+        { "between": ["bath2", "lobby"] },
+        { "between": ["bath3", "lobby"] },
+        { "between": ["terrace", "lobby"], "width": 1.0, "at": 0.5 }
+      ],
+      "windows": [
+        { "room": "bed2", "side": "left" },
+        { "room": "bed2", "side": "back" },
+        { "room": "bed3", "side": "left" },
+        { "room": "bed3", "side": "front", "width": 1.4 },
+        { "room": "bath3", "side": "right", "width": 0.6, "sill": 1.6 },
+        { "room": "bath2", "side": "back", "width": 0.6, "sill": 1.6 }
+      ]
+    }
+  ]
+}

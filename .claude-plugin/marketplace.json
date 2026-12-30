@@ -1,0 +1,11 @@
+{
+  "name": "04sohail",
+  "owner": { "name": "04sohail" },
+  "plugins": [
+    {
+      "name": "house-walkthrough",
+      "source": "./",
+      "description": "Turn a house plan into a furnished 3D walkthrough website at real dimensions."
+    }
+  ]
+}
