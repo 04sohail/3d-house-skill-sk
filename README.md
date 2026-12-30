@@ -2,6 +2,8 @@
 
 A [Claude Code](https://claude.com/claude-code) skill. Tell Claude your plot and rooms, or show it a sketch. It draws a 2D plan for your approval, then builds a furnished 3D house at real dimensions and gives you a website you can walk through on a laptop or phone.
 
+**[Try a live demo](https://house-plan-claude.onrender.com/)**: two real-size house plans you can walk through. It was built with the earlier code that this skill grew out of, so it looks a little different from the screenshots below. The first load downloads about 35 MB.
+
 ![Living room](docs/living.png)
 ![Bedroom](docs/bedroom.png)
 
